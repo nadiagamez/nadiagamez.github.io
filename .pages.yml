@@ -390,8 +390,7 @@ content:
         label: Subject · date · grade line
         type: string
       - name: image
-        label: Photo (optional
-        no children's faces): null
+        label: Photo (optional, no children's faces)
         type: image
         options:
           media: images
