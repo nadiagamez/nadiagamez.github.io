@@ -3,6 +3,8 @@ text: >-
   Open to graduate program, clinical and assistant opportunities. References
   available on request.
 email: name@example.com
+show_email: false
+form_id: ''
 linkedin_url: https://www.linkedin.com/
 linkedin_label: /in/nadia-gamez
 footer: © 2026 Nadia Gamez
