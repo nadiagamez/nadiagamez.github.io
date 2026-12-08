@@ -1,0 +1,29 @@
+# About me tab
+# Easiest way to edit: sign in at https://app.pagescms.org
+heading: About me
+body: |
+  I'm a college student at Modesto Junior College, working toward a career in speech-language pathology. I've spent four years building skills in child education, first through my high school's Child Development and Education pathway and now alongside my work for a local church.
+
+  From November 2023 to May 2024 I worked alongside Ms. F. in a pre-K class at a local private school, planning and teaching lessons on word families, names and counting. I loved how talkative and silly the children were, and I learned to be patient, flexible, and consistent, because young children thrive with consistent guidance.
+
+  In 2024–25 I returned for a second year, this time in Mrs. O.'s kindergarten class. My favorite memory is the morning a group of students all came to greet me with a hug as I arrived to help with their writing. It showed me how rewarding teaching can be, and the true connections you can form with children. That year I also learned how to guide a big, lively group, and I taught lessons in front of the whole class.
+
+  My interest in speech-language pathology started in high school, when I researched the role for a careers project. Through my experience and volunteering, both in school and in church, I know my upbeat energy and positivity belong in helping children communicate, and in supporting their families and communities as a whole.
+facts:
+- label: Focus
+  value: Speech-language pathology
+- label: Education
+  value: Modesto Junior College (in progress)
+- label: Background
+  value: Child Development and Education pathway, 2023–2025
+- label: Experience
+  value: Pre-K and kindergarten classrooms; church office
+- label: Languages
+  value: English, Spanish (intermediate)
+- label: Location
+  value: Central California
+interests_heading: Interests
+interests:
+- Early language development
+- Storytelling and read-alouds
+- Vocabulary and describing words

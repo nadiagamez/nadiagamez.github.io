@@ -1,0 +1,59 @@
+# Resume tab
+# Easiest way to edit: sign in at https://app.pagescms.org
+intro: Education, experience and skills. The PDF has the full version.
+pdf: Nadia-Gamez-Resume.pdf
+education:
+- title: College coursework
+  when: Sept 2025 – Present
+  where: Modesto Junior College, Modesto, CA
+  bullets: []
+- title: High school diploma
+  when: 2021 – 2025
+  where: Class of 2025
+  bullets: []
+- title: Child Development and Education Career Pathway
+  when: 2023 – 2025
+  where: C.T.E. Childcare and C.T.E. Childcare Advanced · completed May 2025
+  bullets:
+  - Two years of coursework in child development and early childhood education.
+  - Wrote and taught lessons in ELA, math, art and PE, each evaluated by a site mentor and the program instructor.
+  - Wrote science, math, art, ELA and PE lesson plans for a class unit project.
+experience:
+- title: Office and Faith Formation Assistant
+  when: June 2024 – Present
+  where: Local church office
+  bullets:
+  - First point of contact for visitors and callers, greeting them professionally and answering inquiries promptly.
+  - Built electronic and paper filing systems and entered records in ParishSOFT.
+  - Handles sensitive information with confidentiality, and creates documents and spreadsheets in Microsoft Office.
+- title: Kindergarten classroom placement, C.T.E. Childcare Advanced
+  when: 2024 – 2025
+  where: Local private school · mentor teacher Mrs. O.
+  bullets:
+  - Planned and taught whole-class lessons in ELA, math, art and PE.
+  - Rated Advanced in all eight areas on three of four site mentor evaluations.
+  - Helped students one-on-one with writing and math.
+- title: Pre-K classroom placement, C.T.E. Childcare
+  when: Nov 2023 – May 2024
+  where: Local private school · mentor teacher Ms. F.
+  bullets:
+  - Planned and taught small-group lessons in ELA, math, art and PE.
+  - Rated Advanced in all eight areas on all four site mentor evaluations, including communication, developmentally appropriate activities, and guiding children.
+  - Led word family, alphabet and name activities that built early reading and language skills.
+- title: Clinical observation hours
+  when: Year
+  where: Setting and supervising clinician
+  bullets:
+  - Number of hours and type of setting, once completed.
+skills:
+- Teaching
+- Classroom management
+- Lesson and curriculum planning
+- Early literacy activities
+- Infant and toddler care
+- Communication
+- Organization
+- Microsoft Office
+- ParishSOFT
+languages: English (native), Spanish (intermediate)
+certifications: First Aid and CPR/AED, adult, child and infant (2024, renewal due). Suicide prevention Youth Gatekeeper training.

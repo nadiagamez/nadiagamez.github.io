@@ -1,0 +1,31 @@
+# Recommendations tab
+# Easiest way to edit: sign in at https://app.pagescms.org
+intro: A letter of reference, and feedback from classroom mentors.
+letters_heading: Letter of reference
+letters:
+- name: J. C.
+  role: Parish Administrator, local church · June 2026
+  summary: Her supervisor for about two years, in part-time and full-time roles.
+  quote: Nadia Gamez is a reliable, motivated, and personable individual who would be an asset to any organization. I highly recommend her without reservation.
+  quote_by: J. C., Parish Administrator
+  full_letter: "To Whom It May Concern,\n\nI am pleased to write this letter of reference for Nadia Gamez, who has been a valued member of our team for approximately two years, both in part-time and full-time capacities. Throughout her tenure, Nadia has demonstrated remarkable flexibility by working across multiple areas within our organization.\n\nNadia possesses excellent people skills, allowing her to work effectively both independently and as part of a group. Her adaptability and professionalism have made her an asset in every role she has taken on, and she consistently brings positive energy to the workplace.\n\nOne of Nadia's most notable qualities is her eagerness to learn. She is always seeking out opportunities for professional growth and development, and she quickly acclimates herself to new tasks and responsibilities. Her ability to learn quickly has consistently impressed colleagues and supervisors alike.\n\nIn summary, Nadia Gamez is a reliable, motivated, and personable individual who would be an asset to any organization. I highly recommend her without reservation.\n\nSincerely,  \nJ. C., Parish Administrator\n"
+mentors_heading: Mentor evaluations
+mentors:
+- rating: Advanced in all 8 areas
+  quote: Great lesson. Students were engaged & had fun especially when they opened the wings back up and saw the paint transfer!
+  quote_by: Mrs. O., kindergarten teacher and site mentor
+- rating: Advanced in all 8 areas
+  quote: The kids had so much fun during this P.E. lesson and wanted to keep playing over and over! Miss Gamez did a great job explaining the directions & reminding students to hop when they started running to win.
+  quote_by: Mrs. O., kindergarten teacher and site mentor
+- rating: Advanced in 4 of 8 areas
+  quote: 'Glows: students were excited! They were engaged in the activity and loved decorating their hats. The activity was great for kinder & the time of year. I love how you get on their level to help…'
+  quote_by: Mrs. O., kindergarten teacher and site mentor
+- rating: Advanced in all 8 areas
+  quote: Nadia did a great job on her lesson. She gave clear instructions to all the students and helped students stay engaged/on task. The students were very interested in the activity and it fit within their developmental needs.
+  quote_by: Ms. F., pre-K teacher and site mentor
+- rating: Advanced in all 8 areas
+  quote: Nadia did a great job with her lesson. The kids were very engaged and excited with the game. Nadia did very well explaining the game and guiding the kids in playing.
+  quote_by: Ms. F., pre-K teacher and site mentor
+- rating: Instructor feedback
+  quote: Great mentor feedback! You are a natural…
+  quote_by: ROP instructor
