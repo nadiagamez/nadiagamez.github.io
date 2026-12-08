@@ -1,0 +1,12 @@
+# Site settings. The words on the page live in the _data folder.
+# Edit them at https://app.pagescms.org (sign in with GitHub).
+title: Nadia Gamez
+kramdown:
+  auto_ids: false
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+  typographic_symbols: { hellip: "...", mdash: "---", ndash: "--", laquo: "<<", raquo: ">>", laquo_space: "<< ", raquo_space: " >>" }
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md

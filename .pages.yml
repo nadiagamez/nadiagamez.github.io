@@ -1,0 +1,458 @@
+# Pages CMS editor setup for Nadia's portfolio. Sign in at https://app.pagescms.org
+# Each entry under 'content' becomes a page in the editor's sidebar.
+
+media:
+- name: images
+  label: Photos
+  input: images
+  output: /images
+  categories:
+  - image
+  rename: safe
+- name: documents
+  label: PDFs
+  input: files
+  output: /files
+  categories:
+  - document
+  rename: safe
+content:
+- name: home
+  label: Top of page (name, intro, photo)
+  type: file
+  path: _data/home.yml
+  fields:
+  - name: kicker
+    label: Title line above your name
+    type: string
+    description: Once licensed, e.g. "Speech-Language Pathologist, M.S., CCC-SLP"
+  - name: name
+    label: Name
+    type: string
+    required: true
+  - name: lead
+    label: Intro sentence
+    type: text
+  - name: photo
+    label: Portrait photo
+    type: image
+    options:
+      media: images
+  - name: photo_alt
+    label: Photo description (for screen readers)
+    type: string
+- name: about
+  label: About me
+  type: file
+  path: _data/about.yml
+  fields:
+  - name: heading
+    label: Heading
+    type: string
+  - name: body
+    label: About me text
+    type: rich-text
+    options:
+      media: false
+  - name: facts
+    label: Quick facts (side box)
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.label}: {fields.value}'
+    fields:
+    - name: label
+      label: Label
+      type: string
+      description: e.g. Focus, Education, Location
+    - name: value
+      label: Text
+      type: string
+  - name: interests_heading
+    label: Interests box heading
+    type: string
+  - name: interests
+    label: Interests
+    type: string
+    list: true
+- name: resume
+  label: Resume
+  type: file
+  path: _data/resume.yml
+  fields:
+  - name: intro
+    label: Short intro under the heading
+    type: string
+  - name: pdf
+    label: Resume PDF
+    type: file
+    options:
+      media: documents
+    description: Upload a PDF, or leave empty to hide the Download button.
+  - name: education
+    label: Education
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title} ({fields.when})'
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: when
+      label: Dates
+      type: string
+    - name: where
+      label: Place / details line
+      type: string
+    - name: bullets
+      label: Bullet points
+      type: string
+      list: true
+  - name: experience
+    label: Experience
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title} ({fields.when})'
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: when
+      label: Dates
+      type: string
+    - name: where
+      label: Place / details line
+      type: string
+    - name: bullets
+      label: Bullet points
+      type: string
+      list: true
+  - name: skills
+    label: Skills
+    type: string
+    list: true
+  - name: languages
+    label: Languages
+    type: string
+  - name: certifications
+    label: Certifications (short summary)
+    type: text
+- name: cover_letter
+  label: Cover letter
+  type: file
+  path: _data/cover_letter.yml
+  fields:
+  - name: intro
+    label: Short intro under the heading
+    type: string
+  - name: pdf
+    label: Cover letter PDF
+    type: file
+    options:
+      media: documents
+    description: Upload a PDF, or leave empty to hide the Download button.
+  - name: meta
+    label: Line at top of letter
+    type: string
+  - name: body
+    label: Letter text
+    type: rich-text
+    options:
+      media: false
+  - name: sign_off
+    label: Sign-off
+    type: string
+  - name: signature
+    label: Signature name
+    type: string
+- name: recommendations
+  label: Recommendations
+  type: file
+  path: _data/recommendations.yml
+  fields:
+  - name: intro
+    label: Short intro under the heading
+    type: string
+  - name: letters_heading
+    label: Letters heading
+    type: string
+  - name: letters
+    label: Letters of reference
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.name}'
+    fields:
+    - name: name
+      label: Name (initials only for privacy)
+      type: string
+    - name: role
+      label: Role and date line
+      type: string
+    - name: summary
+      label: One-line summary
+      type: string
+    - name: quote
+      label: Highlight quote (no quote marks)
+      type: text
+    - name: quote_by
+      label: Quote attributed to
+      type: string
+    - name: full_letter
+      label: Full letter (optional)
+      type: rich-text
+      options:
+        media: false
+  - name: mentors_heading
+    label: Mentor feedback heading
+    type: string
+  - name: mentors
+    label: Mentor evaluations
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.quote_by}: {fields.rating}'
+    fields:
+    - name: rating
+      label: Rating badge
+      type: string
+      description: e.g. Advanced in all 8 areas
+    - name: quote
+      label: Quote (no quote marks)
+      type: text
+    - name: quote_by
+      label: Who said it (initials or role only)
+      type: string
+- name: credentials
+  label: Credentials
+  type: file
+  path: _data/credentials.yml
+  fields:
+  - name: intro
+    label: Short intro under the heading
+    type: string
+  - name: current
+    label: Certifications held
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title}'
+    fields:
+    - name: title
+      label: Name of credential
+      type: string
+    - name: detail
+      label: Issuer and date line
+      type: string
+    - name: description
+      label: Description (optional)
+      type: text
+    - name: status
+      label: Badge color
+      type: select
+      options:
+        values:
+        - value: done
+          label: Green (earned / completed)
+        - value: prog
+          label: Orange (in progress / renewal due)
+        - value: plan
+          label: Outline (planned)
+    - name: status_text
+      label: Badge text
+      type: string
+      description: e.g. Earned, In progress, Renewal due, Planned
+    - name: icon
+      label: Icon
+      type: select
+      options:
+        values:
+        - value: medal
+          label: Medal
+        - value: heart
+          label: Heart with cross (health)
+        - value: ribbon
+          label: Ribbon
+        - value: cap
+          label: Graduation cap
+        - value: document
+          label: Document / license
+        - value: shield
+          label: Shield with check
+  - name: path_heading
+    label: Second section heading
+    type: string
+  - name: path
+    label: Speech-language pathology path
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title}'
+    fields:
+    - name: title
+      label: Name of credential
+      type: string
+    - name: detail
+      label: Issuer and date line
+      type: string
+    - name: description
+      label: Description (optional)
+      type: text
+    - name: status
+      label: Badge color
+      type: select
+      options:
+        values:
+        - value: done
+          label: Green (earned / completed)
+        - value: prog
+          label: Orange (in progress / renewal due)
+        - value: plan
+          label: Outline (planned)
+    - name: status_text
+      label: Badge text
+      type: string
+      description: e.g. Earned, In progress, Renewal due, Planned
+    - name: icon
+      label: Icon
+      type: select
+      options:
+        values:
+        - value: medal
+          label: Medal
+        - value: heart
+          label: Heart with cross (health)
+        - value: ribbon
+          label: Ribbon
+        - value: cap
+          label: Graduation cap
+        - value: document
+          label: Document / license
+        - value: shield
+          label: Shield with check
+- name: work_samples
+  label: Work samples
+  type: file
+  path: _data/work_samples.yml
+  fields:
+  - name: intro
+    label: Short intro under the heading
+    type: text
+  - name: pdf
+    label: Full lesson plans PDF
+    type: file
+    options:
+      media: documents
+    description: Upload a PDF, or leave empty to hide the button.
+  - name: stats
+    label: Highlight numbers
+    type: object
+    list: true
+    fields:
+    - name: number
+      label: Big number
+      type: string
+    - name: label
+      label: Text under it
+      type: string
+  - name: groups
+    label: Sections (e.g. Kindergarten, Pre-K)
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.heading}'
+    fields:
+    - name: heading
+      label: Section heading
+      type: string
+    - name: lessons
+      label: Lessons
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+      fields:
+      - name: title
+        label: Lesson title
+        type: string
+      - name: meta_line
+        label: Subject · date · grade line
+        type: string
+      - name: image
+        label: Photo (optional
+        no children's faces): null
+        type: image
+        options:
+          media: images
+      - name: image_alt
+        label: Photo description
+        type: string
+      - name: caption
+        label: Photo caption
+        type: string
+      - name: tall
+        label: Photo is tall (portrait)
+        type: boolean
+      - name: body
+        label: Lesson write-up
+        type: rich-text
+        options:
+          media: false
+      - name: mentor_quotes
+        label: Mentor quotes
+        type: object
+        list: true
+        fields:
+        - name: quote
+          label: Quote (no quote marks)
+          type: text
+        - name: quote_by
+          label: Who said it
+          type: string
+      - name: why_it_matters
+        label: Why it matters for speech pathology (optional)
+        type: text
+    - name: reflection_title
+      label: Reflection heading (optional)
+      type: string
+    - name: reflection
+      label: Reflection quote (no quote marks)
+      type: text
+    - name: reflection_note
+      label: Reflection source note
+      type: string
+- name: contact
+  label: Contact and footer
+  type: file
+  path: _data/contact.yml
+  fields:
+  - name: heading
+    label: Heading
+    type: string
+  - name: text
+    label: Text
+    type: text
+  - name: email
+    label: Email address (professional)
+    type: string
+  - name: linkedin_url
+    label: LinkedIn link
+    type: string
+  - name: linkedin_label
+    label: LinkedIn text shown
+    type: string
+    description: e.g. /in/nadiagamez
+  - name: footer
+    label: Footer text
+    type: string
