@@ -216,8 +216,7 @@ footer{background:var(--teal2);color:#cbb6d8;font-size:14px;padding:18px max(5vw
  <div class="wrap">
   <div class="head">
    <div><h2>Resume</h2><p>{{ resume.intro | escape }}</p></div>
-{% if resume.pdf.size > 0 %}   <a class="dl" href="{{ resume.pdf }}" target="_blank" rel="noopener">Download PDF</a>
-{% endif %}  </div>
+{% include pdf-button.html pdf=resume.pdf show=resume.show_pdf label="Download PDF" %}  </div>
   <div class="cols">
    <div class="cv">
 {% for sec in (1..2) %}{% if sec == 1 %}{% assign items = resume.education %}{% assign label = "Education" %}{% else %}{% assign items = resume.experience %}{% assign label = "Experience" %}{% endif %}{% if items.size > 0 %}    <h3>{{ label }}</h3>
@@ -238,8 +237,7 @@ footer{background:var(--teal2);color:#cbb6d8;font-size:14px;padding:18px max(5vw
  <div class="wrap">
   <div class="head">
    <div><h2>Cover letter</h2><p>{{ letter.intro | escape }}</p></div>
-{% if letter.pdf.size > 0 %}   <a class="dl" href="{{ letter.pdf }}" target="_blank" rel="noopener">Download PDF</a>
-{% endif %}  </div>
+{% include pdf-button.html pdf=letter.pdf show=letter.show_pdf label="Download PDF" %}  </div>
   <article class="letter">
    <p class="meta">{{ letter.meta | escape }}</p>
    {{ letter.body | markdownify }}
@@ -290,8 +288,7 @@ footer{background:var(--teal2);color:#cbb6d8;font-size:14px;padding:18px max(5vw
  <div class="wrap">
   <div class="head">
    <div><h2>Work samples</h2><p>{{ work.intro | escape }}</p></div>
-{% if work.pdf.size > 0 %}   <a class="dl" href="{{ work.pdf }}" target="_blank" rel="noopener">Open full lesson plans</a>
-{% endif %}  </div>
+{% include pdf-button.html pdf=work.pdf show=work.show_pdf label="Open full lesson plans" %}  </div>
 {% if work.stats.size > 0 %}  <ul class="stats">
 {% for s in work.stats %}   <li><b>{{ s.number | escape }}</b>{{ s.label | escape }}</li>
 {% endfor %}  </ul>

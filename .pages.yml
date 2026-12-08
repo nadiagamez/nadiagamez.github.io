@@ -89,7 +89,12 @@ content:
     type: file
     options:
       media: documents
-    description: Upload a PDF, or leave empty to hide the Download button.
+    description: Upload a PDF here. The button hides itself if no PDF is attached.
+  - name: show_pdf
+    label: Show this button
+    type: boolean
+    default: true
+    description: Untick to hide the button even when a PDF is attached.
   - name: education
     label: Education
     type: object
@@ -155,7 +160,12 @@ content:
     type: file
     options:
       media: documents
-    description: Upload a PDF, or leave empty to hide the Download button.
+    description: Upload a PDF here. The button hides itself if no PDF is attached.
+  - name: show_pdf
+    label: Show this button
+    type: boolean
+    default: true
+    description: Untick to hide the button even when a PDF is attached.
   - name: meta
     label: Line at top of letter
     type: string
@@ -352,7 +362,12 @@ content:
     type: file
     options:
       media: documents
-    description: Upload a PDF, or leave empty to hide the button.
+    description: Upload a PDF here. The button hides itself if no PDF is attached.
+  - name: show_pdf
+    label: Show this button
+    type: boolean
+    default: true
+    description: Untick to hide the button even when a PDF is attached.
   - name: stats
     label: Highlight numbers
     type: object
