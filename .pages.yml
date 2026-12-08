@@ -457,9 +457,18 @@ content:
   - name: text
     label: Text
     type: text
-  - name: email
-    label: Email address (professional)
+  - name: form_id
+    label: Contact form ID (from Formspree)
     type: string
+    description: Paste the form ID from formspree.io, e.g. xyzabcde, or the full form link. Leave empty to hide the form.
+  - name: email
+    label: Email address (only shown if the box below is ticked)
+    type: string
+  - name: show_email
+    label: Show email address on the site
+    type: boolean
+    default: false
+    description: Leave unticked to keep the email private. Visitors can use the contact form instead.
   - name: linkedin_url
     label: LinkedIn link
     type: string

@@ -144,6 +144,15 @@ blockquote cite{display:block;margin-top:8px;font:600 13px "Plus Jakarta Sans",s
 .links{display:grid;gap:10px}
 .links a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:54px;padding:0 18px;border-radius:10px;background:var(--teal2);color:#fff;text-decoration:none;font-weight:700}
 .links span{color:#cbb6d8;font-weight:400;overflow-wrap:anywhere;text-align:right}
+.cform{display:grid;gap:12px;margin-bottom:6px}
+.cform label{display:grid;gap:6px;font-weight:600;font-size:15px;color:#e9def0}
+.cform input,.cform textarea{font:inherit;font-weight:400;color:#231629;background:#fff;border:2px solid transparent;border-radius:10px;padding:12px 14px;width:100%}
+.cform textarea{resize:vertical;min-height:120px}
+.cform input:focus,.cform textarea:focus{outline:none;border-color:var(--coral)}
+.cform .btn{justify-self:start}.cform .btn:disabled{opacity:.6;cursor:wait}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.cform-status{margin:0;min-height:1.4em;font-weight:600}
+.contact .wrap:has(.cform){align-items:start}
 footer{background:var(--teal2);color:#cbb6d8;font-size:14px;padding:18px max(5vw,16px)}
 
 @media(max-width:760px){
@@ -320,7 +329,20 @@ footer{background:var(--teal2);color:#cbb6d8;font-size:14px;padding:18px max(5vw
  <div class="wrap">
   <div><h2>{{ contact.heading | escape }}</h2><p>{{ contact.text | escape }}</p></div>
   <div class="links">
-{% if contact.email.size > 0 %}   <a href="mailto:{{ contact.email }}" target="_blank" rel="noopener">Email <span>{{ contact.email | escape }}</span></a>
+{%- assign form_id = contact.form_id | strip -%}
+{%- if form_id.size > 0 -%}
+{%- assign form_start = form_id | slice: 0, 4 -%}
+{%- if form_start == "http" %}{% assign form_url = form_id %}{% else %}{% assign form_url = form_id | prepend: "https://formspree.io/f/" %}{% endif %}
+   <form class="cform" id="cform" action="{{ form_url }}" method="POST">
+    <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+    <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+    <label>Message<textarea name="message" rows="5" required></textarea></label>
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+    <button class="btn solid" type="submit">Send message</button>
+    <p class="cform-status" role="status" aria-live="polite"></p>
+   </form>
+{%- endif %}
+{% if contact.show_email == true and contact.email.size > 0 %}   <a href="mailto:{{ contact.email }}" target="_blank" rel="noopener">Email <span>{{ contact.email | escape }}</span></a>
 {% endif %}{% if contact.linkedin_url.size > 0 %}   <a href="{{ contact.linkedin_url }}" target="_blank" rel="noopener">LinkedIn <span>{{ contact.linkedin_label | default: contact.linkedin_url | escape }}</span></a>
 {% endif %}  </div>
  </div>
@@ -351,6 +373,19 @@ footer{background:var(--teal2);color:#cbb6d8;font-size:14px;padding:18px max(5vw
  };
  window.addEventListener('hashchange',()=>show(true));
  show(false);
+ const form=document.getElementById('cform');
+ if(form){
+  const status=form.querySelector('.cform-status'),btn=form.querySelector('button');
+  form.addEventListener('submit',async e=>{
+   e.preventDefault();btn.disabled=true;status.textContent='Sending…';
+   try{
+    const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+    if(r.ok){form.reset();status.textContent='Thank you! Your message was sent.';}
+    else status.textContent='Sorry, the message could not be sent. Please try again later.';
+   }catch(err){status.textContent='Sorry, the message could not be sent. Please check your connection and try again.';}
+   btn.disabled=false;
+  });
+ }
 }
 </script>
 </body>
