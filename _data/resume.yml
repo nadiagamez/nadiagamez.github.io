@@ -2,6 +2,7 @@
 # Easiest way to edit: sign in at https://app.pagescms.org
 intro: Education, experience and skills. The PDF has the full version.
 pdf: Nadia-Gamez-Resume.pdf
+show_pdf: true
 education:
 - title: College coursework
   when: Sept 2025 – Present

@@ -2,6 +2,7 @@
 # Easiest way to edit: sign in at https://app.pagescms.org
 intro: Lesson plans Nadia wrote and taught at a local private school, in pre-K (2023–24) and kindergarten (2024–25), as part of her Child Development and Education pathway.
 pdf: Work-Samples.pdf
+show_pdf: true
 stats:
 - number: '8'
   label: lessons planned, taught and mentor-evaluated

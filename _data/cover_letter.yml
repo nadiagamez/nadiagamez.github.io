@@ -2,6 +2,7 @@
 # Easiest way to edit: sign in at https://app.pagescms.org
 intro: A general letter of introduction.
 pdf: Nadia-Gamez-Cover-Letter.pdf
+show_pdf: true
 meta: Nadia Gamez · Central California
 body: |
   Dear Hiring Committee,
