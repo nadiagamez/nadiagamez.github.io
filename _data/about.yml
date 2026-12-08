@@ -36,7 +36,7 @@ facts:
   - label: Experience
     value: Pre-K and kindergarten classrooms; church office
   - label: Languages
-    value: English, Spanish (intermediate)
+    value: "English, Spanish "
   - label: Location
     value: Central California
 interests_heading: Interests
