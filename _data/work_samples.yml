@@ -1,214 +1,363 @@
-# Work samples tab
-# Easiest way to edit: sign in at https://app.pagescms.org
-intro: Lesson plans Nadia wrote and taught at a local private school, in pre-K (2023–24) and kindergarten (2024–25), as part of her Child Development and Education pathway.
-pdf: Work-Samples.pdf
+intro: >-
+  Lesson plans Nadia wrote and taught at a local private school, in pre-K
+  (2023–24) and kindergarten (2024–25), as part of her Child Development and
+  Education pathway.
 show_pdf: true
 stats:
-- number: '8'
-  label: lessons planned, taught and mentor-evaluated
-- number: 7 of 8
-  label: rated Advanced in all 8 areas
-- number: Pre-K and K
-  label: small groups and whole classes, ages 4 to 6
+  - number: "8"
+    label: lessons planned, taught and mentor-evaluated
+  - number: 7 of 8
+    label: rated Advanced in all 8 areas
+  - number: Pre-K and K
+    label: small groups and whole classes, ages 4 to 6
 groups:
-- heading: Kindergarten, 2024–25
-  lessons:
-  - title: 'Waiting for Wings: story butterflies'
-    meta_line: Storytelling · April 10, 2025 · Kindergarten
-    image: /images/butterfly-craft.jpg
-    image_alt: 'Butterfly paint-transfer craft: a black butterfly with matching orange, blue and yellow paint on both wings.'
-    caption: Nadia's sample butterfly. Children painted one wing, folded the paper, and opened it to find a matching wing.
-    tall: false
-    body: |
-      **Standard.** Key ideas and details: with prompting and support, identify characters, setting, and major events in a story.
+  - heading: Kindergarten, 2024–25
+    lessons:
+      - title: "Waiting for Wings: story butterflies"
+        meta_line: Storytelling · April 10, 2025 · Kindergarten
+        image: /images/butterfly-craft.jpg
+        image_alt: >-
+          Butterfly paint-transfer craft: a black butterfly with matching
+          orange, blue and yellow paint on both wings.
+        caption: >-
+          Nadia's sample butterfly. Children painted one wing, folded the paper,
+          and opened it to find a matching wing.
+        tall: false
+        body: >
+          **Standard.** Key ideas and details: with prompting and support,
+          identify characters, setting, and major events in a story.
 
-      **Objectives.** Connect the setting of the book to the craft, and compare the craft with the story insightfully and independently.
 
-      #### How it worked
+          **Objectives.** Connect the setting of the book to the craft, and
+          compare the craft with the story insightfully and independently.
 
-      - Nadia read *Waiting for Wings* by Lois Ehlert on the carpet, changing her voice through the story and showing every page.
-      - She asked what the children knew about butterflies, and taught that butterfly wings always match: what one wing has, the other must have.
-      - She showed her sample on the projector while explaining each step, checked for questions, then guided children at their desks.
-      - To close, children explained what the craft teaches and described their own artwork.
 
-      #### Her evaluation
+          #### How it worked
 
-      "My clear instructions and recommendations visibly helped students manage their craft. Every student was engaged and applied their own sense of creativity to their work."
-    mentor_quotes:
-    - quote: Great lesson. Students were engaged & had fun especially when they opened the wings back up and saw the paint transfer!
-      quote_by: Mrs. O., kindergarten teacher and site mentor
-    why_it_matters: expressive read-alouds, story grammar (characters, setting, events) and having children describe their own work all build the narrative language skills that speech-language pathologists target.
-  - title: Raindrop addition
-    meta_line: Early math · March 6, 2025 · Kindergarten
-    image: /images/raindrop-addition.jpg
-    image_alt: 'Math craft: three paper clouds labelled 1+1, 1+2 and 1+3, each with the matching number of blue fingerprint raindrops below.'
-    caption: 'Raindrop addition: fingerprint drops show each answer.'
-    tall: false
-    body: |
-      **Standard.** Operations and algebraic thinking: understand addition as putting together and adding to.
 
-      #### How it worked
+          - Nadia read *Waiting for Wings* by Lois Ehlert on the carpet,
+          changing her voice through the story and showing every page.
 
-      - Nadia opened by talking about the changing weather until the class brought up rainy days: "Today I have a fun math lesson that will use rain drops!"
-      - Children wrote the answer to each equation in its cloud, then dipped a finger in blue paint and dotted that many raindrops below.
-      - To close, the class answered each equation together and shared their clouds.
+          - She asked what the children knew about butterflies, and taught that
+          butterfly wings always match: what one wing has, the other must have.
 
-      #### Her evaluation
+          - She showed her sample on the projector while explaining each step,
+          checked for questions, then guided children at their desks.
 
-      "The introduction excited students as well as the opportunity to work with paint while learning math." She also helped students one-on-one with the math.
-    mentor_quotes:
-    - quote: This lesson was so fun! The kids were engaged & loved using paint to show their addition equations.
-      quote_by: Mrs. O., kindergarten teacher and site mentor
-    why_it_matters: ''
-  - title: Decorate your own beanie
-    meta_line: Art · February 5, 2025 · Kindergarten
-    image: /images/beanie-craft.jpg
-    image_alt: Paper beanie decorated with colorful stripes, flowers, zigzags and dots, with a cotton-ball brim and pom-pom.
-    caption: Nadia's sample beanie.
-    tall: true
-    body: |
-      **Objective.** Help children combine ideas and widen their creative minds.
+          - To close, children explained what the craft teaches and described
+          their own artwork.
 
-      #### How it worked
 
-      - Nadia asked: "When it's cold, how do we stay warm? If we could decorate our own beanies with things we like, how would we personalize them?"
-      - She showed her sample, collected the children's ideas, and guided them as they added details with crayons, markers and cotton balls.
-      - Children gathered on the carpet to share their beanies.
+          #### Her evaluation
 
-      #### Her evaluation
 
-      "All students were engaged and expressed their ideas personally to me." Next time she'll give step-by-step instructions and hand out materials more smoothly.
-    mentor_quotes:
-    - quote: 'Glows: students were excited! They were engaged in the activity and loved decorating their hats. The activity was great for kinder & the time of year. I love how you get on their level to help…'
-      quote_by: Mrs. O., kindergarten teacher and site mentor
-    why_it_matters: ''
-  - title: Hula-hoop relay
-    meta_line: Physical education · May 13, 2025 · Kindergarten
-    image: ''
-    image_alt: ''
-    caption: ''
-    tall: false
-    body: |
-      Two teams raced to hop through a row of six hula hoops, carry the last hoop back and stack it on their cone, practicing gross motor skills and moving through a group safely. The game took a different direction than planned, and the children had even more fun.
-    mentor_quotes:
-    - quote: The kids had so much fun during this P.E. lesson and wanted to keep playing over and over! Miss Gamez did a great job explaining the directions & reminding students to hop when they started running to win.
-      quote_by: Mrs. O., kindergarten teacher and site mentor
-    why_it_matters: ''
-  reflection_title: Reflection, year two
-  reflection: My favorite memory is a time on one morning, as I entered the class and began to help guide students in their writing skills, a group of students all came to greet me with a hug. This instance stuck out to me because it showed me how rewarding teaching can be, and the true connections one can form with their students.
-  reflection_note: From Nadia's 2024–25 worksite reflection.
-- heading: Pre-K, 2023–24
-  lessons:
-  - title: 'Word families: "at" puzzles'
-    meta_line: Early literacy · March 27, 2024 · Pre-K
-    image: /images/at-word-puzzles.jpg
-    image_alt: 'Word family puzzles made from craft sticks: pictures of a cat, bat, mat, pat and hat, with the letters of each word along the bottom.'
-    caption: Craft-stick puzzles for cat, bat, mat, pat and hat.
-    tall: false
-    body: |
-      **Objective.** Practice the "at" word family so children recognize common "at" words on sight and remember them.
+          "My clear instructions and recommendations visibly helped students
+          manage their craft. Every student was engaged and applied their own
+          sense of creativity to their work."
+        mentor_quotes:
+          - quote: >-
+              Great lesson. Students were engaged & had fun especially when they
+              opened the wings back up and saw the paint transfer!
+            quote_by: Mrs. O., kindergarten teacher and site mentor
+        why_it_matters: >-
+          expressive read-alouds, story grammar (characters, setting, events)
+          and having children describe their own work all build the narrative
+          language skills that speech-language pathologists target.
+      - title: Raindrop addition
+        meta_line: Early math · March 6, 2025 · Kindergarten
+        image: /images/raindrop-addition.jpg
+        image_alt: >-
+          Math craft: three paper clouds labelled 1+1, 1+2 and 1+3, each with
+          the matching number of blue fingerprint raindrops below.
+        caption: "Raindrop addition: fingerprint drops show each answer."
+        tall: false
+        body: >
+          **Standard.** Operations and algebraic thinking: understand addition
+          as putting together and adding to.
 
-      #### How it worked
 
-      - Children sat in groups of five, each with a tray of five craft-stick puzzles, about 10 minutes per group.
-      - Nadia reminded them they were learning word families and asked which family they were focusing on.
-      - She guided each child in sounding out and reading every word, then they mixed up the pieces and solved them again.
-      - After at least two rounds, each child got positive feedback.
+          #### How it worked
 
-      #### Her evaluation
 
-      "The lesson went great, it was easy to instruct and easy for kids to understand, kids were able to independently work and take feedback."
-    mentor_quotes:
-    - quote: Nadia did a great job with her lesson. She had everything prepared and ready. The kids enjoyed doing the word puzzles. Nadia did a great job helping the kids sound out the words, and stay engaged in the activity.
-      quote_by: Ms. F., pre-K teacher and site mentor
-    - quote: This was such a fun lesson, the students really enjoyed themselves. Great job Nadia
-      quote_by: ROP instructor
-    why_it_matters: rhyming families and sounding words out build phonological awareness, a core early skill that speech-language pathologists assess and support.
-  - title: Raindrop names
-    meta_line: Name recognition · January 17, 2024 · Pre-K
-    image: /images/raindrop-names.jpg
-    image_alt: 'Name craft: a paper cloud with the name Nadia, and five raindrops below it, each holding one letter of the name, joined to the cloud by marker lines.'
-    caption: Nadia's sample raindrop name craft.
-    tall: false
-    body: |
-      **Standards.** Encourage neatness and connecting letters to a name; practice counting the letters in names.
+          - Nadia opened by talking about the changing weather until the class
+          brought up rainy days: "Today I have a fun math lesson that will use
+          rain drops!"
 
-      After talking about the season and the weather, children traced their dotted names on a paper cloud, glued it onto dark blue paper, wrote one letter of their name on each raindrop, then drew marker lines connecting the raindrops to the cloud.
+          - Children wrote the answer to each equation in its cloud, then dipped
+          a finger in blue paint and dotted that many raindrops below.
 
-      #### Her evaluation
+          - To close, the class answered each equation together and shared their
+          clouds.
 
-      "Although students struggled, with a little of redirection, they all completed their crafts beautifully and well." Her notes add that the children accurately counted the letters in their names.
-    mentor_quotes:
-    - quote: Ms. Gamez's project did a great job using name recognition. Her project was enjoyed by the students.
-      quote_by: Site supervising mentor
-    - quote: This was a great lesson, very creative!
-      quote_by: ROP instructor
-    why_it_matters: ''
-  - title: Counting caterpillars
-    meta_line: Early math · February 7, 2024 · Pre-K
-    image: /images/counting-caterpillars.jpg
-    image_alt: 'Counting caterpillars craft: eight heart-faced caterpillars numbered 1 to 8, each with that many dot-painted body segments in red, pink and purple.'
-    caption: Counting caterpillars, numbers 1 to 8.
-    tall: true
-    body: |
-      **Standard.** Counting and cardinality: count to tell the number of objects, pairing each object with one and only one number name.
 
-      **Objectives.** Practice matching a number to an amount of objects, and practice spacing and neatness.
+          #### Her evaluation
 
-      #### How it worked
 
-      - Nadia opened by reading a book about caterpillars.
-      - Children sat in groups of 4 to 5 with caterpillar papers numbered down the side, corks, and red, pink and purple paint.
-      - They pointed to and read each number, then stamped that many body segments with a cork.
-      - To close, they shared their crafts, complimented each other's work, and laid them out to dry.
+          "The introduction excited students as well as the opportunity to work
+          with paint while learning math." She also helped students one-on-one
+          with the math.
+        mentor_quotes:
+          - quote: >-
+              This lesson was so fun! The kids were engaged & loved using paint
+              to show their addition equations.
+            quote_by: Mrs. O., kindergarten teacher and site mentor
+      - title: Decorate your own beanie
+        meta_line: Art · February 5, 2025 · Kindergarten
+        image: /images/beanie-craft.jpg
+        image_alt: >-
+          Paper beanie decorated with colorful stripes, flowers, zigzags and
+          dots, with a cotton-ball brim and pom-pom.
+        caption: Nadia's sample beanie.
+        tall: true
+        body: >
+          **Objective.** Help children combine ideas and widen their creative
+          minds.
 
-      #### Her evaluation
 
-      "Craft was a little messy but fun to do." Next time she plans to set up the station more neatly and explain the steps more clearly before children begin.
-    mentor_quotes:
-    - quote: Nadia did a great job on her lesson. She gave clear instructions to all the students and helped students stay engaged/on task. The students were very interested in the activity and it fit within their developmental needs.
-      quote_by: Ms. F., pre-K teacher and site mentor
-    - quote: Great mentor feedback! You are a natural…
-      quote_by: ROP instructor
-    why_it_matters: ''
-  - title: Listen-and-grab cup game
-    meta_line: Physical education · April 30, 2024 · Pre-K
-    image: ''
-    image_alt: ''
-    caption: ''
-    tall: false
-    body: |
-      Two children faced each other with a cup between them and touched their head, shoulders, knees or toes as Nadia called each one, racing to grab the cup only when she said "cup." The objective: listen to cues, react accordingly, and show focus.
-    mentor_quotes:
-    - quote: Nadia did a great job with her lesson. The kids were very engaged and excited with the game. Nadia did very well explaining the game and guiding the kids in playing.
-      quote_by: Ms. F., pre-K teacher and site mentor
-    why_it_matters: waiting for and responding to a spoken cue is listening and auditory comprehension practice.
-  reflection_title: Reflection, year one
-  reflection: From November 2023 to May 2024, I have had the pleasure of working closely with my mentor Ms. F., [a teacher at a local private school], in their amazing pre-k class… I learned responsibility and patience at my site this year. I learned to always be open to change in teaching and always be willing to stay consistent with the kids, as they thrive in consistent guidance.
-  reflection_note: From Nadia's 2023–24 worksite reflection.
-- heading: 'Class project: Winter Wonderland unit (December 2023)'
-  lessons:
-  - title: Describing Tacky the Penguin
-    meta_line: Language arts · semester final, graded 150/150 · planned for 1st grade
-    image: /images/penguin-collage.jpg
-    image_alt: 'Penguin collage: a paper penguin with white belly, orange beak and feet, on a background of blue and white tissue-paper squares.'
-    caption: Nadia's sample penguin collage for the unit's art lesson.
-    tall: true
-    body: |
-      For her class's semester final, Nadia's group planned a penguin-themed day of lessons: a story, a song, penguin-move exercises, a snack, art, counting by fives, a make-your-own-snow science lab, and this language lesson.
+          #### How it worked
 
-      **Objective.** Children look back at the book and use creative, thoughtful adjectives to describe Tacky.
 
-      #### How it works
+          - Nadia asked: "When it's cold, how do we stay warm? If we could
+          decorate our own beanies with things we like, how would we personalize
+          them?"
 
-      - Open with a question: "Would you say you do many different things from others? What are some of those things?"
-      - Read *Tacky the Penguin* on the carpet, then talk together about what Tacky is like.
-      - At tables, children have seven minutes to fill an adjective worksheet, looking back at the book for ideas.
-      - Back on the carpet, they share their adjectives and explain which of Tacky's actions connect to each word.
+          - She showed her sample, collected the children's ideas, and guided
+          them as they added details with crayons, markers and cotton balls.
 
-      In the science lab, children also gave one adjective each to describe how the snow felt in their hands.
-    mentor_quotes: []
-    why_it_matters: building descriptive vocabulary and linking words to evidence in a story are core language goals in speech-language therapy.
-  reflection_title: ''
-  reflection: ''
-  reflection_note: ''
+          - Children gathered on the carpet to share their beanies.
+
+
+          #### Her evaluation
+
+
+          "All students were engaged and expressed their ideas personally to
+          me." Next time she'll give step-by-step instructions and hand out
+          materials more smoothly.
+        mentor_quotes:
+          - quote: >-
+              Glows: students were excited! They were engaged in the activity
+              and loved decorating their hats. The activity was great for kinder
+              & the time of year. I love how you get on their level to help…
+            quote_by: Mrs. O., kindergarten teacher and site mentor
+      - title: Hula-hoop relay
+        meta_line: Physical education · May 13, 2025 · Kindergarten
+        tall: false
+        body: >
+          Two teams raced to hop through a row of six hula hoops, carry the last
+          hoop back and stack it on their cone, practicing gross motor skills
+          and moving through a group safely. The game took a different direction
+          than planned, and the children had even more fun.
+        mentor_quotes:
+          - quote: >-
+              The kids had so much fun during this P.E. lesson and wanted to
+              keep playing over and over! Miss Gamez did a great job explaining
+              the directions & reminding students to hop when they started
+              running to win.
+            quote_by: Mrs. O., kindergarten teacher and site mentor
+    reflection_title: Reflection, year two
+    reflection: >-
+      My favorite memory is a time on one morning, as I entered the class and
+      began to help guide students in their writing skills, a group of students
+      all came to greet me with a hug. This instance stuck out to me because it
+      showed me how rewarding teaching can be, and the true connections one can
+      form with their students.
+    reflection_note: From Nadia's 2024–25 worksite reflection.
+  - heading: Pre-K, 2023–24
+    lessons:
+      - title: "Word families: \"at\" puzzles"
+        meta_line: Early literacy · March 27, 2024 · Pre-K
+        image: /images/at-word-puzzles.jpg
+        image_alt: >-
+          Word family puzzles made from craft sticks: pictures of a cat, bat,
+          mat, pat and hat, with the letters of each word along the bottom.
+        caption: Craft-stick puzzles for cat, bat, mat, pat and hat.
+        tall: false
+        body: >
+          **Objective.** Practice the "at" word family so children recognize
+          common "at" words on sight and remember them.
+
+
+          #### How it worked
+
+
+          - Children sat in groups of five, each with a tray of five craft-stick
+          puzzles, about 10 minutes per group.
+
+          - Nadia reminded them they were learning word families and asked which
+          family they were focusing on.
+
+          - She guided each child in sounding out and reading every word, then
+          they mixed up the pieces and solved them again.
+
+          - After at least two rounds, each child got positive feedback.
+
+
+          #### Her evaluation
+
+
+          "The lesson went great, it was easy to instruct and easy for kids to
+          understand, kids were able to independently work and take feedback."
+        mentor_quotes:
+          - quote: >-
+              Nadia did a great job with her lesson. She had everything prepared
+              and ready. The kids enjoyed doing the word puzzles. Nadia did a
+              great job helping the kids sound out the words, and stay engaged
+              in the activity.
+            quote_by: Ms. F., pre-K teacher and site mentor
+          - quote: >-
+              This was such a fun lesson, the students really enjoyed
+              themselves. Great job Nadia
+            quote_by: ROP instructor
+        why_it_matters: >-
+          rhyming families and sounding words out build phonological awareness,
+          a core early skill that speech-language pathologists assess and
+          support.
+      - title: Raindrop names
+        meta_line: Name recognition · January 17, 2024 · Pre-K
+        image: /images/raindrop-names.jpg
+        image_alt: >-
+          Name craft: a paper cloud with the name Nadia, and five raindrops
+          below it, each holding one letter of the name, joined to the cloud by
+          marker lines.
+        caption: Nadia's sample raindrop name craft.
+        tall: false
+        body: >
+          **Standards.** Encourage neatness and connecting letters to a name;
+          practice counting the letters in names.
+
+
+          After talking about the season and the weather, children traced their
+          dotted names on a paper cloud, glued it onto dark blue paper, wrote
+          one letter of their name on each raindrop, then drew marker lines
+          connecting the raindrops to the cloud.
+
+
+          #### Her evaluation
+
+
+          "Although students struggled, with a little of redirection, they all
+          completed their crafts beautifully and well." Her notes add that the
+          children accurately counted the letters in their names.
+        mentor_quotes:
+          - quote: >-
+              Ms. Gamez's project did a great job using name recognition. Her
+              project was enjoyed by the students.
+            quote_by: Site supervising mentor
+          - quote: This was a great lesson, very creative!
+            quote_by: ROP instructor
+      - title: Counting caterpillars
+        meta_line: Early math · February 7, 2024 · Pre-K
+        image: /images/counting-caterpillars.jpg
+        image_alt: >-
+          Counting caterpillars craft: eight heart-faced caterpillars numbered 1
+          to 8, each with that many dot-painted body segments in red, pink and
+          purple.
+        caption: Counting caterpillars, numbers 1 to 8.
+        tall: true
+        body: >
+          **Standard.** Counting and cardinality: count to tell the number of
+          objects, pairing each object with one and only one number name.
+
+
+          **Objectives.** Practice matching a number to an amount of objects,
+          and practice spacing and neatness.
+
+
+          #### How it worked
+
+
+          - Nadia opened by reading a book about caterpillars.
+
+          - Children sat in groups of 4 to 5 with caterpillar papers numbered
+          down the side, corks, and red, pink and purple paint.
+
+          - They pointed to and read each number, then stamped that many body
+          segments with a cork.
+
+          - To close, they shared their crafts, complimented each other's work,
+          and laid them out to dry.
+
+
+          #### Her evaluation
+
+
+          "Craft was a little messy but fun to do." Next time she plans to set
+          up the station more neatly and explain the steps more clearly before
+          children begin.
+        mentor_quotes:
+          - quote: >-
+              Nadia did a great job on her lesson. She gave clear instructions
+              to all the students and helped students stay engaged/on task. The
+              students were very interested in the activity and it fit within
+              their developmental needs.
+            quote_by: Ms. F., pre-K teacher and site mentor
+          - quote: Great mentor feedback! You are a natural…
+            quote_by: ROP instructor
+      - title: Listen-and-grab cup game
+        meta_line: Physical education · April 30, 2024 · Pre-K
+        tall: false
+        body: >
+          Two children faced each other with a cup between them and touched
+          their head, shoulders, knees or toes as Nadia called each one, racing
+          to grab the cup only when she said "cup." The objective: listen to
+          cues, react accordingly, and show focus.
+        mentor_quotes:
+          - quote: >-
+              Nadia did a great job with her lesson. The kids were very engaged
+              and excited with the game. Nadia did very well explaining the game
+              and guiding the kids in playing.
+            quote_by: Ms. F., pre-K teacher and site mentor
+        why_it_matters: >-
+          waiting for and responding to a spoken cue is listening and auditory
+          comprehension practice.
+    reflection_title: Reflection, year one
+    reflection: >-
+      From November 2023 to May 2024, I have had the pleasure of working closely
+      with my mentor Ms. F., [a teacher at a local private school], in their
+      amazing pre-k class… I learned responsibility and patience at my site this
+      year. I learned to always be open to change in teaching and always be
+      willing to stay consistent with the kids, as they thrive in consistent
+      guidance.
+    reflection_note: From Nadia's 2023–24 worksite reflection.
+  - heading: "Class project: Winter Wonderland unit (December 2023)"
+    lessons:
+      - title: Describing Tacky the Penguin
+        meta_line: Language arts · semester final, graded 150/150 · planned for 1st grade
+        image: /images/penguin-collage.jpg
+        image_alt: >-
+          Penguin collage: a paper penguin with white belly, orange beak and
+          feet, on a background of blue and white tissue-paper squares.
+        caption: Nadia's sample penguin collage for the unit's art lesson.
+        tall: true
+        body: >
+          For her class's semester final, Nadia's group planned a penguin-themed
+          day of lessons: a story, a song, penguin-move exercises, a snack, art,
+          counting by fives, a make-your-own-snow science lab, and this language
+          lesson.
+
+
+          **Objective.** Children look back at the book and use creative,
+          thoughtful adjectives to describe Tacky.
+
+
+          #### How it works
+
+
+          - Open with a question: "Would you say you do many different things
+          from others? What are some of those things?"
+
+          - Read *Tacky the Penguin* on the carpet, then talk together about
+          what Tacky is like.
+
+          - At tables, children have seven minutes to fill an adjective
+          worksheet, looking back at the book for ideas.
+
+          - Back on the carpet, they share their adjectives and explain which of
+          Tacky's actions connect to each word.
+
+
+          In the science lab, children also gave one adjective each to describe
+          how the snow felt in their hands.
+        why_it_matters: >-
+          building descriptive vocabulary and linking words to evidence in a
+          story are core language goals in speech-language therapy.
