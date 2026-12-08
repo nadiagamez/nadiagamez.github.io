@@ -1,0 +1,17 @@
+{%- comment -%}
+  PDF button. Shows only when the "Show this button" box is ticked AND a PDF is attached:
+  either a web link (https://...) or a file that really exists in this site.
+{%- endcomment -%}
+{%- assign pdf = include.pdf | strip -%}
+{%- assign show = true -%}
+{%- if include.show == false or pdf == "" -%}{%- assign show = false -%}{%- endif -%}
+{%- if show -%}
+  {%- assign start = pdf | slice: 0, 4 -%}
+  {%- unless start == "http" -%}
+    {%- assign p = pdf | prepend: "/" | replace: "//", "/" -%}
+    {%- assign found = site.static_files | where: "path", p | first -%}
+    {%- unless found -%}{%- assign show = false -%}{%- endunless -%}
+  {%- endunless -%}
+{%- endif -%}
+{%- if show %}   <a class="dl" href="{{ pdf | relative_url }}" target="_blank" rel="noopener">{{ include.label }}</a>
+{% endif -%}
