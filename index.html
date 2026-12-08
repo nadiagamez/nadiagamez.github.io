@@ -343,7 +343,19 @@ footer{background:var(--teal2);color:#cbb6d8;font-size:14px;padding:18px max(5vw
    </form>
 {%- endif %}
 {% if contact.show_email == true and contact.email.size > 0 %}   <a href="mailto:{{ contact.email }}" target="_blank" rel="noopener">Email <span>{{ contact.email | escape }}</span></a>
-{% endif %}{% if contact.linkedin_url.size > 0 %}   <a href="{{ contact.linkedin_url }}" target="_blank" rel="noopener">LinkedIn <span>{{ contact.linkedin_label | default: contact.linkedin_url | escape }}</span></a>
+{% endif %}
+{%- comment -%} LinkedIn: use the full link if given; if the link is only the LinkedIn home page, build it from the /in/... text; hide the button if there is no profile. {%- endcomment -%}
+{%- assign li_url = contact.linkedin_url | strip -%}
+{%- assign li_label = contact.linkedin_label | strip -%}
+{%- assign li_path = li_url | remove: "https://" | remove: "http://" | remove: "www." | remove: "linkedin.com" | remove: "/" -%}
+{%- if li_path == "" and li_label contains "in/" -%}
+{%- assign li_slug = li_label | split: "in/" | last | remove: "/" | strip -%}
+{%- if li_slug.size > 0 %}{% assign li_url = li_slug | prepend: "https://www.linkedin.com/in/" %}{% assign li_path = li_slug %}{% endif -%}
+{%- endif -%}
+{%- assign li_start = li_url | slice: 0, 4 -%}
+{%- if li_start != "http" %}{% assign li_url = li_url | prepend: "https://" %}{% endif -%}
+{%- if li_path.size > 0 %}
+   <a href="{{ li_url | escape }}" target="_blank" rel="noopener">LinkedIn <span>{{ li_label | default: li_url | escape }}</span></a>
 {% endif %}  </div>
  </div>
 </section>
