@@ -254,7 +254,7 @@ groups:
           purple.
         caption: Counting caterpillars, numbers 1 to 8.
         tall: true
-        body: >
+        body: >-
           **Standard.** Counting and cardinality: count to tell the number of
           objects, pairing each object with one and only one number name.
 
@@ -265,8 +265,6 @@ groups:
 
           #### How it worked
 
-
-          - Nadia opened by reading a book about caterpillars.
 
           - Children sat in groups of 4 to 5 with caterpillar papers numbered
           down the side, corks, and red, pink and purple paint.
